@@ -5,7 +5,7 @@
 [1/5] Loading About Me... 0.354s
     - 💻 Full Stack Developer with 8+ years of experience building fast, scalable, and elegant applications.
     - 🚀 Transitioned from a career in Law to Computer Science to pursue a childhood dream.
-    - 🌎 Based in Turkey, aiming for professional opportunities across Europe.
+    - 🌎 Based in Barcelona, aiming for professional opportunities across Europe.
     - 🎯 Fusing technology and creativity: AI, responsive design, and interactive web apps.
 
 [2/5] Installing Skills... 0.682s
